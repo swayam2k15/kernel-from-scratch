@@ -1,0 +1,7 @@
+kfs: kernel from scratch
+------------------------
+You are reading a file stored in the initramfs, a cpio archive linked into
+the kernel image. The shell that ran `cat` was started by /init, the first
+user process, which the kernel created by hand at boot.
+
+Everything you can run here is in this archive too: type `ls`.
